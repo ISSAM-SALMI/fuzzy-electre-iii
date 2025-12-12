@@ -1,0 +1,5 @@
+numpy
+pandas
+scikit-fuzzy
+matplotlib
+streamlit
